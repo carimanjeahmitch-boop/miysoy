@@ -1,0 +1,232 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Empowerment Technologies - School Project</title>
+  <meta name="description" content="Empowerment Technologies school project website - ready to use." />
+  <style>
+    :root{
+      --bg:#f7fbff; --card:#ffffff; --accent:#0b6efd; --muted:#6b7280; --accent-2:#2dd4bf;
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111}
+    .container{max-width:var(--maxw);margin:30px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center;margin-top:22px}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(6,7,20,0.06)}
+    h1{margin:0 0 8px 0;font-size:26px}
+    p.lead{margin:0;color:var(--muted)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+    .sections{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:20px}
+    .section{margin-bottom:14px}
+    .page-title{font-size:18px;margin:0 0 8px 0}
+    .small{color:var(--muted);font-size:14px}
+    footer{text-align:center;color:var(--muted);margin-top:30px;padding:30px 0}/* responsive */
+@media(max-width:880px){
+  .hero{grid-template-columns:1fr;}
+  .sections{grid-template-columns:1fr}
+  nav a{display:none}
+  header{align-items:flex-start}
+  .logo{width:48px;height:48px}
+}
+
+/* simple anchor scroll */
+.toc a{display:block;padding:8px 0;color:var(--accent);text-decoration:none}
+
+/* contact form simple */
+form input, form textarea{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-top:8px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:540px){.grid-2{grid-template-columns:1fr}}
+
+/* banner image */
+.banner{height:160px;border-radius:10px;background-image:linear-gradient(180deg,rgba(11,110,253,0.9),rgba(45,212,191,0.9)),url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=000000');background-size:cover;background-position:center;color:#fff;padding:18px;display:flex;flex-direction:column;justify-content:center}
+
+  </style>
+</head>
+<body>
+  <!--
+    HOW TO USE THIS FILE
+    1) Save this file as emptech_site.html on your phone or PC.
+    2) Open it in any browser (tap the file) to preview offline.
+    3) To publish online: upload this file to GitHub Pages, Netlify Drop, or any static host (no login required for those services if you have accounts).
+    4) If you want a Google Sites version, copy-paste the text pieces into site.google.com pages.Replace placeholders [Your Name], [School], [Teacher] and image links as needed.
+
+-->
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">ET</div>
+        <div>
+          <div style="font-weight:800">Empowerment Technologies</div>
+          <div style="font-size:12px;color:var(--muted)">School Project • Student Website</div>
+        </div>
+      </div>
+      <nav class="toc">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#what">What is EmpTech</a>
+        <a href="#activities">Activities</a>
+        <a href="#creative">Creative</a>
+        <a href="#reflection">Reflection</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header><main>
+  <section id="home" class="hero">
+    <div>
+      <div class="card banner">
+        <h1>Welcome to My EmpTech Project</h1>
+        <p class="lead">This site shows my outputs, reflections, and creative works in Empowerment Technologies. I learned how to use digital tools and practice responsible online behavior.</p>
+      </div>
+
+      <div class="sections">
+        <div class="card">
+          <h2 class="page-title">Quick Links</h2>
+          <p class="small">Jump to each section to view content or download files.</p>
+          <div style="margin-top:10px">
+            <a class="btn" href="#activities">See Activities</a>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin:0 0 6px 0">Project Info</h3>
+            <div class="small">Student: <strong>[Your Name]</strong></div>
+            <div class="small">Grade & Section: <strong>[Grade & Section]</strong></div>
+            <div class="small">School: <strong>[Your School]</strong></div>
+            <div class="small">Teacher: <strong>[Your Teacher]</strong></div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h3 style="margin:0 0 6px 0">Colors & Fonts</h3>
+            <div class="small">Primary: Blue (Accent). Secondary: Teal. Clean, readable font.</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">Project Summary</h3>
+      <p class="small">A short summary of your EmpTech journey: what you learned, skills gained, and how technology helped your school tasks.</p>
+      <ul>
+        <li>Digital tools: Google Docs, Slides, Canva</li>
+        <li>Online safety and digital citizenship</li>
+        <li>Multimedia project creation</li>
+      </ul>
+      <p style="margin-top:12px"><a class="btn" href="#contact">Contact Me</a></p>
+    </div>
+  </section>
+
+  <section id="about" class="card section" style="margin-top:18px">
+    <h2 class="page-title">About Me</h2>
+    <p class="small">Hello! I am a student who enjoys learning about technology and using it to create projects for school. I like making posters, presentations, and short videos.</p>
+
+    <div style="margin-top:12px" class="grid-2">
+      <div>
+        <h4 style="margin:0 0 6px 0">Basic Info</h4>
+        <p class="small">Name: <strong>[Your Name]</strong><br>Grade & Section: <strong>[Grade & Section]</strong><br>School: <strong>[Your School]</strong></p>
+      </div>
+      <div>
+        <h4 style="margin:0 0 6px 0">Interests</h4>
+        <p class="small">Editing, design, multimedia, online research, collaboration.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="what" class="card section">
+    <h2 class="page-title">What is Empowerment Technologies?</h2>
+    <p class="small">Empowerment Technologies (EmpTech) teaches how to use digital tools responsibly and creatively. It covers online safety, digital citizenship, productivity apps, and multimedia creation.</p>
+
+    <h4 style="margin-top:10px">Topics Covered</h4>
+    <ol class="small">
+      <li>Basic computer and internet skills</li>
+      <li>Google Workspace (Docs, Slides, Sheets, Forms)</li>
+      <li>Digital citizenship and online safety</li>
+      <li>Multimedia and content creation</li>
+      <li>Collaboration and communication tools</li>
+    </ol>
+  </section>
+
+  <section id="activities" class="card section">
+    <h2 class="page-title">Activities & Outputs</h2>
+    <div class="small">
+      <h4>Activity 1: Online Safety Awareness</h4>
+      <p>Learned why personal information must be protected and how to set privacy settings on social accounts.</p>
+
+      <h4>Activity 2: Identifying Reliable Sources</h4>
+      <p>Practiced checking authors, dates, and sources to know if a website is credible.</p>
+
+      <h4>Activity 3: Social Campaign Concept</h4>
+      <p>Interviewed community members, chose an issue, and created a social campaign plan.</p>
+
+      <h4>Activity 4: Google Workspace Tools</h4>
+      <p>Created shared documents and slides for group work and learned how to collaborate online.</p>
+
+      <h4>Activity 5: Multimedia</h4>
+      <p>Created posters, infographics, and a short video using basic editing apps.</p>
+    </div>
+  </section>
+
+  <section id="creative" class="card section">
+    <h2 class="page-title">Creative Works</h2>
+    <p class="small">Here are examples of creative outputs. Replace image links with your own files when publishing.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=000000" alt="poster" style="width:100%;border-radius:8px">
+        <h4 style="margin:8px 0 0 0">Social Awareness Poster</h4>
+        <p class="small">Short description of the poster idea and message.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=000000" alt="infographic" style="width:100%;border-radius:8px">
+        <h4 style="margin:8px 0 0 0">Infographic</h4>
+        <p class="small">Infographic about online safety and identifying fake news.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reflection" class="card section">
+    <h2 class="page-title">Reflection</h2>
+    <p class="small">Empowerment Technologies helped me become more confident using digital tools. I learned to be responsible online, to check sources, and to create multimedia that can share important messages.</p>
+    <p class="small" style="margin-top:8px">I plan to keep improving by practicing video editing, designing better posters, and learning more about web tools.</p>
+  </section>
+
+  <section id="contact" class="card section">
+    <h2 class="page-title">Contact</h2>
+    <p class="small">If you want to reach me, use the details below or send a message using the form.</p>
+    <div style="display:grid;grid-template-columns:1fr 320px;gap:12px">
+      <div>
+        <form onsubmit="alert('This is a demo form. Replace with real form or email link.');return false;">
+          <div class="grid-2">
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Your email" required>
+          </div>
+          <input type="text" placeholder="Subject" required>
+          <textarea rows="5" placeholder="Message" required></textarea>
+          <div style="margin-top:8px"><button class="btn">Send Message</button></div>
+        </form>
+      </div>
+      <aside class="card">
+        <h4 style="margin:0 0 6px 0">Contact Details</h4>
+        <p class="small">Email: <strong>[Your Email]</strong><br>Phone: <strong>[Optional]</strong></p>
+        <p class="small">Tip: Replace this card with your teacher's contact if required by your assignment.</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="small">Made for Empowerment Technologies • Replace placeholders with your info before submission.</div>
+</footer>
+
+  </div>
+</body>
+</html>
